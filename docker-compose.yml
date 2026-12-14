@@ -1,0 +1,13 @@
+services:
+  backend:
+    build:
+      context: ./app/backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./app/backend/.env
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./data/crm_local.db
+    volumes:
+      - ./data:/app/data
