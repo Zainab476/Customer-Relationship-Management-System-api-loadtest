@@ -1,0 +1,51 @@
+{
+    "title": "meetings",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "user_id": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string",
+            "maxLength": 300
+        },
+        "description": {
+            "type": "string",
+            "nullable": true
+        },
+        "meeting_date": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "duration_minutes": {
+            "type": "integer",
+            "default": 30
+        },
+        "location": {
+            "type": "string",
+            "maxLength": 300,
+            "nullable": true
+        },
+        "attendees": {
+            "type": "string",
+            "nullable": true
+        },
+        "status": {
+            "type": "string",
+            "maxLength": 50,
+            "default": "scheduled"
+        },
+        "related_customer_id": {
+            "type": "integer",
+            "nullable": true
+        }
+    },
+    "required": [
+        "title",
+        "meeting_date",
+        "user_id"
+    ]
+}

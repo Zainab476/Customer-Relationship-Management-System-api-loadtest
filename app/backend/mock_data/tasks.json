@@ -1,0 +1,52 @@
+[
+    {
+        "title": "Follow up with John Smith on enterprise plan",
+        "description": "Send pricing proposal and schedule follow-up call",
+        "status": "todo",
+        "priority": "high",
+        "deadline": "2026-07-10",
+        "assigned_to": "Sales Team",
+        "related_customer_id": 1,
+        "user_id": "957639"
+    },
+    {
+        "title": "Prepare HIPAA compliance docs for Sunrise Healthcare",
+        "description": "Compile all HIPAA-related documentation for Mike Chen",
+        "status": "todo",
+        "priority": "high",
+        "deadline": "2026-07-08",
+        "assigned_to": "Legal Team",
+        "related_customer_id": 3,
+        "user_id": "957639"
+    },
+    {
+        "title": "Send renewal proposal to Emily Davis",
+        "description": "Prepare Q3 renewal offer with discount",
+        "status": "completed",
+        "priority": "medium",
+        "deadline": "2026-07-05",
+        "assigned_to": "Account Manager",
+        "related_customer_id": 4,
+        "user_id": "957639"
+    },
+    {
+        "title": "Schedule demo for David Lee",
+        "description": "Set up product demo for Innovate Co team",
+        "status": "todo",
+        "priority": "medium",
+        "deadline": "2026-07-12",
+        "assigned_to": "John Doe",
+        "related_customer_id": 2,
+        "user_id": "957639"
+    },
+    {
+        "title": "Onboard DataFlow Analytics",
+        "description": "Complete onboarding process for new customer",
+        "status": "todo",
+        "priority": "high",
+        "deadline": "2026-07-15",
+        "assigned_to": "Customer Success",
+        "related_customer_id": 5,
+        "user_id": "957639"
+    }
+]

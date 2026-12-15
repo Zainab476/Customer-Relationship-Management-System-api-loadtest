@@ -1,0 +1,57 @@
+[
+    {
+        "name": "John Smith",
+        "email": "john.smith@acmecorp.com",
+        "phone": "+1-555-1001",
+        "company_id": 1,
+        "status": "active",
+        "priority": 5,
+        "notes": "Key decision maker. Interested in enterprise plan. Had demo on June 15. Follow up needed.",
+        "source": "Website",
+        "user_id": "957639"
+    },
+    {
+        "name": "Sarah Johnson",
+        "email": "sarah.j@globaltech.com",
+        "phone": "+1-555-1002",
+        "company_id": 2,
+        "status": "active",
+        "priority": 4,
+        "notes": "Technical lead. Evaluating our API integration capabilities.",
+        "source": "Referral",
+        "user_id": "957639"
+    },
+    {
+        "name": "Mike Chen",
+        "email": "mike.chen@sunrisehealth.com",
+        "phone": "+1-555-1003",
+        "company_id": 3,
+        "status": "active",
+        "priority": 3,
+        "notes": "Needs HIPAA compliance documentation before proceeding.",
+        "source": "Conference",
+        "user_id": "957639"
+    },
+    {
+        "name": "Emily Davis",
+        "email": "emily.d@peakfinancial.com",
+        "phone": "+1-555-1004",
+        "company_id": 4,
+        "status": "inactive",
+        "priority": 2,
+        "notes": "Contract ended Q1. Possible renewal in Q3.",
+        "source": "Cold Call",
+        "user_id": "957639"
+    },
+    {
+        "name": "Robert Wilson",
+        "email": "r.wilson@greenenergy.com",
+        "phone": "+1-555-1005",
+        "company_id": 5,
+        "status": "active",
+        "priority": 4,
+        "notes": "Expanding team. Looking for bulk licensing options.",
+        "source": "LinkedIn",
+        "user_id": "957639"
+    }
+]

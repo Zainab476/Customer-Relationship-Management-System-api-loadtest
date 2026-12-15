@@ -1,0 +1,22 @@
+2026-07-04 04:13:02,328 - main - INFO - === Logging system initialized ===
+2026-07-04 04:13:02,328 - main - INFO - Log file: logs/app_20260704_041302.log
+2026-07-04 04:13:02,328 - main - INFO - Log level: INFO
+2026-07-04 04:13:02,328 - main - INFO - Timestamp: 20260704_041302
+2026-07-04 04:13:02,414 - main - INFO - Included router: routers.activities.router
+2026-07-04 04:13:03,294 - main - INFO - Included router: routers.ai_summary.router
+2026-07-04 04:13:03,310 - main - INFO - Included router: routers.aihub.router
+2026-07-04 04:13:03,319 - main - INFO - Included router: routers.auth.router
+2026-07-04 04:13:03,353 - main - INFO - Included router: routers.companies.router
+2026-07-04 04:13:03,388 - main - INFO - Included router: routers.customers.router
+2026-07-04 04:13:03,390 - main - INFO - Included router: routers.health.router
+2026-07-04 04:13:03,424 - main - INFO - Included router: routers.leads.router
+2026-07-04 04:13:03,459 - main - INFO - Included router: routers.meetings.router
+2026-07-04 04:13:03,472 - main - INFO - Included router: routers.settings.router
+2026-07-04 04:13:03,500 - main - INFO - Included router: routers.storage.router
+2026-07-04 04:13:03,540 - main - INFO - Included router: routers.tasks.router
+2026-07-04 04:13:03,548 - main - INFO - Included router: routers.user.router
+2026-07-04 04:13:03,550 - main - INFO - === Application startup initiated ===
+2026-07-04 04:13:03,550 - services.database - INFO - Ignore creating tables
+2026-07-04 04:13:03,550 - services.mock_data - INFO - Ignore initialize data
+2026-07-04 04:13:03,550 - services.auth - INFO - Ignore initialize admin
+2026-07-04 04:13:03,550 - main - INFO - === Application startup completed successfully ===

@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Alice Brown",
+        "email": "alice.b@techstart.io",
+        "phone": "+1-555-2001",
+        "status": "new",
+        "priority": "high",
+        "source": "Website",
+        "assigned_to": "Sales Team",
+        "company_name": "TechStart Inc",
+        "notes": "Downloaded whitepaper. Requested pricing info.",
+        "user_id": "957639"
+    },
+    {
+        "name": "David Lee",
+        "email": "david.lee@innovate.co",
+        "phone": "+1-555-2002",
+        "status": "contacted",
+        "priority": "medium",
+        "source": "LinkedIn",
+        "assigned_to": "John Doe",
+        "company_name": "Innovate Co",
+        "notes": "Initial call completed. Scheduling demo.",
+        "user_id": "957639"
+    },
+    {
+        "name": "Lisa Wang",
+        "email": "lisa.w@cloudnine.com",
+        "phone": "+1-555-2003",
+        "status": "qualified",
+        "priority": "high",
+        "source": "Referral",
+        "assigned_to": "Jane Smith",
+        "company_name": "CloudNine Systems",
+        "notes": "Budget approved. Decision expected this month.",
+        "user_id": "957639"
+    },
+    {
+        "name": "Tom Harris",
+        "email": "tom.h@retailplus.com",
+        "phone": "+1-555-2004",
+        "status": "new",
+        "priority": "low",
+        "source": "Cold Call",
+        "assigned_to": "Sales Team",
+        "company_name": "RetailPlus",
+        "notes": "Left voicemail. Will try again next week.",
+        "user_id": "957639"
+    },
+    {
+        "name": "Jennifer Martinez",
+        "email": "j.martinez@dataflow.io",
+        "phone": "+1-555-2005",
+        "status": "won",
+        "priority": "high",
+        "source": "Conference",
+        "assigned_to": "John Doe",
+        "company_name": "DataFlow Analytics",
+        "notes": "Contract signed. Onboarding scheduled.",
+        "user_id": "957639"
+    }
+]

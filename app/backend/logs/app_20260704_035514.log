@@ -1,0 +1,98 @@
+2026-07-04 03:55:14,533 - main - INFO - === Logging system initialized ===
+2026-07-04 03:55:14,534 - main - INFO - Log file: logs/app_20260704_035514.log
+2026-07-04 03:55:14,534 - main - INFO - Log level: INFO
+2026-07-04 03:55:14,534 - main - INFO - Timestamp: 20260704_035514
+2026-07-04 03:55:19,463 - main - INFO - Included router: routers.aihub.router
+2026-07-04 03:55:19,657 - main - INFO - Included router: routers.auth.router
+2026-07-04 03:55:19,688 - main - INFO - Included router: routers.health.router
+2026-07-04 03:55:19,798 - main - INFO - Included router: routers.settings.router
+2026-07-04 03:55:19,952 - main - INFO - Included router: routers.storage.router
+2026-07-04 03:55:20,128 - main - INFO - Included router: routers.user.router
+2026-07-04 03:55:20,129 - main - INFO - === Application startup initiated ===
+2026-07-04 03:55:20,130 - services.database - INFO - Ignore creating tables
+2026-07-04 03:55:20,130 - services.mock_data - INFO - Ignore initialize data
+2026-07-04 03:55:20,130 - services.auth - INFO - Ignore initialize admin
+2026-07-04 03:55:20,130 - main - INFO - === Application startup completed successfully ===
+2026-07-04 03:55:36,161 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-07-04 03:55:36,161 - core.database - WARNING - Database session maker not available, attempting lazy initialization...
+2026-07-04 03:55:36,161 - core.database - WARNING - Database not initialized, attempting lazy initialization...
+2026-07-04 03:55:36,162 - core.database - INFO - Starting database initialization...
+2026-07-04 03:55:36,162 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-07-04 03:55:36,162 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-07-04 03:55:36,163 - core.database - INFO - Creating async database engine...
+2026-07-04 03:55:36,163 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-07-04 03:55:36,515 - core.database - INFO - Database engine created successfully
+2026-07-04 03:55:36,515 - core.database - INFO - Creating async session maker...
+2026-07-04 03:55:36,515 - core.database - INFO - Async session maker created successfully
+2026-07-04 03:55:36,516 - core.database - INFO - Database connection initialized successfully
+2026-07-04 03:55:36,516 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-07-04 03:55:36,516 - core.database - INFO - 🔧 Starting table creation...
+2026-07-04 03:55:37,030 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-07-04 03:55:37,030 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0005s
+2026-07-04 03:55:37,030 - routers.auth - INFO - [token/exchange] Received platform token exchange request
+2026-07-04 03:55:37,030 - core.config - DEBUG - Read dynamic attribute oidc_issuer_url from environment variable OIDC_ISSUER_URL
+2026-07-04 03:55:37,031 - routers.auth - DEBUG - [token/exchange] Verifying token with issuer: https://auth.atoms.dev/api/v1/oidc/platform/tokens/verify
+2026-07-04 03:55:37,390 - httpcore.connection - DEBUG - connect_tcp.started host='auth.atoms.dev' port=443 local_address=None timeout=5.0 socket_options=None
+2026-07-04 03:55:37,404 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7ff5d85cbee0>
+2026-07-04 03:55:37,404 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7ff5d2c55840> server_hostname='auth.atoms.dev' timeout=5.0
+2026-07-04 03:55:37,412 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7ff5d2bd51b0>
+2026-07-04 03:55:37,412 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-07-04 03:55:37,412 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-07-04 03:55:37,412 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-07-04 03:55:37,413 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-07-04 03:55:37,413 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-07-04 03:55:37,446 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 04 Jul 2026 10:55:37 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'x-response-time', b'0.001s'), (b'x-request-id', b'1e4efad376c515435ee0ce715bc227d6'), (b'cf-cache-status', b'DYNAMIC'), (b'Content-Encoding', b'gzip'), (b'Server', b'cloudflare'), (b'CF-RAY', b'a15d9942de795e27-LAX')])
+2026-07-04 03:55:37,447 - httpx - INFO - HTTP Request: POST https://auth.atoms.dev/api/v1/oidc/platform/tokens/verify "HTTP/1.1 200 OK"
+2026-07-04 03:55:37,448 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-07-04 03:55:37,448 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-07-04 03:55:37,448 - httpcore.http11 - DEBUG - response_closed.started
+2026-07-04 03:55:37,449 - httpcore.http11 - DEBUG - response_closed.complete
+2026-07-04 03:55:37,449 - httpcore.connection - DEBUG - close.started
+2026-07-04 03:55:37,449 - httpcore.connection - DEBUG - close.complete
+2026-07-04 03:55:37,450 - routers.auth - DEBUG - [token/exchange] Issuer response status: 200
+2026-07-04 03:55:37,450 - routers.auth - DEBUG - [token/exchange] Issuer response body: {'success': True, 'data': {'email': 'alshaikh995@gmail.com', 'exp': 1783426011, 'iat': 1780834011, 'pv': 0, 'user_id': 957639}, 'message': 'Platform token verified', 'code': 0, 'timestamp': '2026-07-04T10:55:37.442762'}
+2026-07-04 03:55:37,450 - routers.auth - INFO - [token/exchange] Token verified, platform_user_id=957639, email=alshaikh995@gmail.com
+2026-07-04 03:55:37,450 - core.config - DEBUG - Read dynamic attribute admin_user_id from environment variable ADMIN_USER_ID
+2026-07-04 03:55:37,450 - routers.auth - INFO - [token/exchange] User verified: platform_user_id=957639, role=admin
+2026-07-04 03:55:37,452 - routers.auth - DEBUG - [token/exchange] User object for token issuance: id=957639, email=alshaikh995@gmail.com, role=admin
+2026-07-04 03:55:37,452 - core.config - DEBUG - Read dynamic attribute jwt_expire_minutes from environment variable JWT_EXPIRE_MINUTES
+2026-07-04 03:55:37,452 - core.config - DEBUG - Read dynamic attribute jwt_secret_key from environment variable JWT_SECRET_KEY
+2026-07-04 03:55:37,452 - core.config - DEBUG - Read dynamic attribute jwt_algorithm from environment variable JWT_ALGORITHM
+2026-07-04 03:55:37,801 - core.auth - DEBUG - Authentication token created for user hash: 649c04ce
+2026-07-04 03:55:37,802 - routers.auth - INFO - [token/exchange] Token issued successfully for user_id=957639, expires_at=2026-08-03 10:55:37.452658+00:00
+2026-07-04 03:55:37,802 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.7724s
+2026-07-04 03:55:38,516 - core.database - INFO - Tables initialized successfully
+2026-07-04 03:55:38,516 - core.database - DEBUG - [DB_OP] Create tables completed in 2.0001s
+2026-07-04 03:55:38,581 - core.database - INFO - Lazy database initialization completed successfully
+2026-07-04 03:55:38,581 - core.database - DEBUG - [DB_OP] Database session created successfully in 2.4207s
+2026-07-04 03:55:38,582 - routers.auth - INFO - [token/exchange] Received platform token exchange request
+2026-07-04 03:55:38,582 - routers.auth - DEBUG - [token/exchange] Verifying token with issuer: https://auth.atoms.dev/api/v1/oidc/platform/tokens/verify
+2026-07-04 03:55:38,606 - httpcore.connection - DEBUG - connect_tcp.started host='auth.atoms.dev' port=443 local_address=None timeout=5.0 socket_options=None
+2026-07-04 03:55:38,612 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7ff5d85f6e30>
+2026-07-04 03:55:38,613 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x7ff5d2c077c0> server_hostname='auth.atoms.dev' timeout=5.0
+2026-07-04 03:55:38,619 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x7ff5d85f5b40>
+2026-07-04 03:55:38,620 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-07-04 03:55:38,620 - httpcore.http11 - DEBUG - send_request_headers.complete
+2026-07-04 03:55:38,620 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-07-04 03:55:38,620 - httpcore.http11 - DEBUG - send_request_body.complete
+2026-07-04 03:55:38,620 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-07-04 03:55:38,638 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 04 Jul 2026 10:55:38 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'x-response-time', b'0.001s'), (b'x-request-id', b'a143d832e47c178a2030afa1da23bd30'), (b'cf-cache-status', b'DYNAMIC'), (b'Content-Encoding', b'gzip'), (b'Server', b'cloudflare'), (b'CF-RAY', b'a15d994a6da33f0c-LAX')])
+2026-07-04 03:55:38,639 - httpx - INFO - HTTP Request: POST https://auth.atoms.dev/api/v1/oidc/platform/tokens/verify "HTTP/1.1 200 OK"
+2026-07-04 03:55:38,639 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-07-04 03:55:38,639 - httpcore.http11 - DEBUG - receive_response_body.complete
+2026-07-04 03:55:38,640 - httpcore.http11 - DEBUG - response_closed.started
+2026-07-04 03:55:38,640 - httpcore.http11 - DEBUG - response_closed.complete
+2026-07-04 03:55:38,640 - httpcore.connection - DEBUG - close.started
+2026-07-04 03:55:38,641 - httpcore.connection - DEBUG - close.complete
+2026-07-04 03:55:38,641 - routers.auth - DEBUG - [token/exchange] Issuer response status: 200
+2026-07-04 03:55:38,641 - routers.auth - DEBUG - [token/exchange] Issuer response body: {'success': True, 'data': {'email': 'alshaikh995@gmail.com', 'exp': 1783426011, 'iat': 1780834011, 'pv': 0, 'user_id': 957639}, 'message': 'Platform token verified', 'code': 0, 'timestamp': '2026-07-04T10:55:38.634335'}
+2026-07-04 03:55:38,641 - routers.auth - INFO - [token/exchange] Token verified, platform_user_id=957639, email=alshaikh995@gmail.com
+2026-07-04 03:55:38,641 - routers.auth - INFO - [token/exchange] User verified: platform_user_id=957639, role=admin
+2026-07-04 03:55:38,642 - routers.auth - DEBUG - [token/exchange] User object for token issuance: id=957639, email=alshaikh995@gmail.com, role=admin
+2026-07-04 03:55:38,642 - core.auth - DEBUG - Authentication token created for user hash: 649c04ce
+2026-07-04 03:55:38,642 - routers.auth - INFO - [token/exchange] Token issued successfully for user_id=957639, expires_at=2026-08-03 10:55:38.642444+00:00
+2026-07-04 03:55:38,643 - core.database - DEBUG - [DB_OP] Database session cleanup after 2.4819s
+2026-07-04 03:56:36,861 - services.database - DEBUG - [DB_OP] Starting database close
+2026-07-04 03:56:36,929 - core.database - INFO - Database connection closed and engine disposed
+2026-07-04 03:56:36,930 - services.database - INFO - Database connections closed
+2026-07-04 03:56:36,930 - services.database - DEBUG - [DB_OP] Database close completed in 0.0683s

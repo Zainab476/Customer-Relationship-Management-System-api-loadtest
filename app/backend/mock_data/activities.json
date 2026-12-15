@@ -1,0 +1,37 @@
+[
+    {
+        "type": "customer_added",
+        "description": "New customer John Smith added from Acme Corp",
+        "related_entity": "customers",
+        "related_entity_id": 1,
+        "user_id": "957639"
+    },
+    {
+        "type": "lead_converted",
+        "description": "Lead Jennifer Martinez converted to customer",
+        "related_entity": "leads",
+        "related_entity_id": 5,
+        "user_id": "957639"
+    },
+    {
+        "type": "meeting_scheduled",
+        "description": "Demo scheduled with Acme Corp for July 8",
+        "related_entity": "meetings",
+        "related_entity_id": 1,
+        "user_id": "957639"
+    },
+    {
+        "type": "task_completed",
+        "description": "Renewal proposal sent to Emily Davis",
+        "related_entity": "tasks",
+        "related_entity_id": 3,
+        "user_id": "957639"
+    },
+    {
+        "type": "lead_added",
+        "description": "New lead Alice Brown from TechStart Inc",
+        "related_entity": "leads",
+        "related_entity_id": 1,
+        "user_id": "957639"
+    }
+]

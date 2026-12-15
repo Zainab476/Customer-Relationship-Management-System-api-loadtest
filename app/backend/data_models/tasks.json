@@ -1,0 +1,48 @@
+{
+    "title": "tasks",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "user_id": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string",
+            "maxLength": 300
+        },
+        "description": {
+            "type": "string",
+            "nullable": true
+        },
+        "status": {
+            "type": "string",
+            "maxLength": 50,
+            "default": "todo"
+        },
+        "priority": {
+            "type": "string",
+            "maxLength": 20,
+            "default": "medium"
+        },
+        "deadline": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+        },
+        "assigned_to": {
+            "type": "string",
+            "maxLength": 200,
+            "nullable": true
+        },
+        "related_customer_id": {
+            "type": "integer",
+            "nullable": true
+        }
+    },
+    "required": [
+        "title",
+        "user_id"
+    ]
+}

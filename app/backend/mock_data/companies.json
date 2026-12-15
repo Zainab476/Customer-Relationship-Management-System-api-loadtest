@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Acme Corp",
+        "industry": "Technology",
+        "address": "123 Tech Blvd, San Francisco, CA",
+        "phone": "+1-555-0101",
+        "email": "info@acmecorp.com",
+        "website": "https://acmecorp.com",
+        "user_id": "957639"
+    },
+    {
+        "name": "GlobalTech Solutions",
+        "industry": "Software",
+        "address": "456 Innovation Dr, Austin, TX",
+        "phone": "+1-555-0102",
+        "email": "contact@globaltech.com",
+        "website": "https://globaltech.com",
+        "user_id": "957639"
+    },
+    {
+        "name": "Sunrise Healthcare",
+        "industry": "Healthcare",
+        "address": "789 Medical Center Way, Boston, MA",
+        "phone": "+1-555-0103",
+        "email": "admin@sunrisehealth.com",
+        "website": "https://sunrisehealth.com",
+        "user_id": "957639"
+    },
+    {
+        "name": "Peak Financial",
+        "industry": "Finance",
+        "address": "321 Wall St, New York, NY",
+        "phone": "+1-555-0104",
+        "email": "info@peakfinancial.com",
+        "website": "https://peakfinancial.com",
+        "user_id": "957639"
+    },
+    {
+        "name": "Green Energy Co",
+        "industry": "Energy",
+        "address": "654 Solar Ave, Denver, CO",
+        "phone": "+1-555-0105",
+        "email": "hello@greenenergy.com",
+        "website": "https://greenenergy.com",
+        "user_id": "957639"
+    }
+]

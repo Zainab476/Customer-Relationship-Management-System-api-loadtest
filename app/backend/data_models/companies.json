@@ -1,0 +1,45 @@
+{
+    "title": "companies",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "user_id": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string",
+            "maxLength": 200
+        },
+        "industry": {
+            "type": "string",
+            "maxLength": 100,
+            "nullable": true
+        },
+        "address": {
+            "type": "string",
+            "maxLength": 500,
+            "nullable": true
+        },
+        "phone": {
+            "type": "string",
+            "maxLength": 50,
+            "nullable": true
+        },
+        "email": {
+            "type": "string",
+            "maxLength": 200,
+            "nullable": true
+        },
+        "website": {
+            "type": "string",
+            "maxLength": 300,
+            "nullable": true
+        }
+    },
+    "required": [
+        "name",
+        "user_id"
+    ]
+}

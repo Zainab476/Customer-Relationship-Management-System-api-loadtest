@@ -1,0 +1,57 @@
+[
+    {
+        "title": "Enterprise Plan Demo - Acme Corp",
+        "description": "Product demo for John Smith and team",
+        "meeting_date": "2026-07-08T10:00:00",
+        "duration_minutes": 60,
+        "location": "Zoom",
+        "attendees": "John Smith, Sales Team",
+        "status": "scheduled",
+        "related_customer_id": 1,
+        "user_id": "957639"
+    },
+    {
+        "title": "API Integration Discussion - GlobalTech",
+        "description": "Technical deep dive on API capabilities",
+        "meeting_date": "2026-07-09T14:00:00",
+        "duration_minutes": 45,
+        "location": "Google Meet",
+        "attendees": "Sarah Johnson, Engineering",
+        "status": "scheduled",
+        "related_customer_id": 2,
+        "user_id": "957639"
+    },
+    {
+        "title": "Quarterly Review - Green Energy",
+        "description": "Review Q2 usage and discuss expansion",
+        "meeting_date": "2026-07-11T11:00:00",
+        "duration_minutes": 30,
+        "location": "Office",
+        "attendees": "Robert Wilson, Account Manager",
+        "status": "scheduled",
+        "related_customer_id": 5,
+        "user_id": "957639"
+    },
+    {
+        "title": "Onboarding Kickoff - DataFlow",
+        "description": "Initial onboarding session",
+        "meeting_date": "2026-07-15T09:00:00",
+        "duration_minutes": 90,
+        "location": "Zoom",
+        "attendees": "Jennifer Martinez, Customer Success",
+        "status": "scheduled",
+        "related_customer_id": 5,
+        "user_id": "957639"
+    },
+    {
+        "title": "Contract Renewal Discussion - Peak Financial",
+        "description": "Discuss renewal terms and pricing",
+        "meeting_date": "2026-07-07T15:00:00",
+        "duration_minutes": 30,
+        "location": "Phone",
+        "attendees": "Emily Davis, Account Manager",
+        "status": "completed",
+        "related_customer_id": 4,
+        "user_id": "957639"
+    }
+]

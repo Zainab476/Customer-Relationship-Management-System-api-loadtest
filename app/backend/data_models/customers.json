@@ -1,0 +1,51 @@
+{
+    "title": "customers",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer"
+        },
+        "user_id": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string",
+            "maxLength": 200
+        },
+        "email": {
+            "type": "string",
+            "maxLength": 200
+        },
+        "phone": {
+            "type": "string",
+            "maxLength": 50
+        },
+        "company_id": {
+            "type": "integer",
+            "nullable": true
+        },
+        "status": {
+            "type": "string",
+            "maxLength": 50,
+            "default": "active"
+        },
+        "priority": {
+            "type": "integer",
+            "default": 3
+        },
+        "notes": {
+            "type": "string",
+            "nullable": true
+        },
+        "source": {
+            "type": "string",
+            "maxLength": 100,
+            "nullable": true
+        }
+    },
+    "required": [
+        "name",
+        "email",
+        "user_id"
+    ]
+}

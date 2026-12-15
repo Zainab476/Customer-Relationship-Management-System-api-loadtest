@@ -1,0 +1,26 @@
+2026-07-04 04:03:12,281 - main - INFO - === Logging system initialized ===
+2026-07-04 04:03:12,281 - main - INFO - Log file: logs/app_20260704_040312.log
+2026-07-04 04:03:12,281 - main - INFO - Log level: INFO
+2026-07-04 04:03:12,281 - main - INFO - Timestamp: 20260704_040312
+2026-07-04 04:03:12,369 - main - INFO - Included router: routers.activities.router
+2026-07-04 04:03:13,198 - main - INFO - Included router: routers.ai_summary.router
+2026-07-04 04:03:13,220 - main - INFO - Included router: routers.aihub.router
+2026-07-04 04:03:13,230 - main - INFO - Included router: routers.auth.router
+2026-07-04 04:03:13,261 - main - INFO - Included router: routers.companies.router
+2026-07-04 04:03:13,294 - main - INFO - Included router: routers.customers.router
+2026-07-04 04:03:13,296 - main - INFO - Included router: routers.health.router
+2026-07-04 04:03:13,332 - main - INFO - Included router: routers.leads.router
+2026-07-04 04:03:13,363 - main - INFO - Included router: routers.meetings.router
+2026-07-04 04:03:13,376 - main - INFO - Included router: routers.settings.router
+2026-07-04 04:03:13,398 - main - INFO - Included router: routers.storage.router
+2026-07-04 04:03:13,432 - main - INFO - Included router: routers.tasks.router
+2026-07-04 04:03:13,438 - main - INFO - Included router: routers.user.router
+2026-07-04 04:03:13,439 - main - INFO - === Application startup initiated ===
+2026-07-04 04:03:13,439 - services.database - INFO - Ignore creating tables
+2026-07-04 04:03:13,439 - services.mock_data - INFO - Ignore initialize data
+2026-07-04 04:03:13,439 - services.auth - INFO - Ignore initialize admin
+2026-07-04 04:03:13,439 - main - INFO - === Application startup completed successfully ===
+2026-07-04 04:08:07,344 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-07-04 04:12:47,932 - services.database - DEBUG - [DB_OP] Starting database close
+2026-07-04 04:12:47,932 - services.database - INFO - Database connections closed
+2026-07-04 04:12:47,933 - services.database - DEBUG - [DB_OP] Database close completed in 0.0006s
