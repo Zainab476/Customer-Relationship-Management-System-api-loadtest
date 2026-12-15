@@ -10,6 +10,8 @@ on:
 jobs:
   k6-load-test:
     runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: "sqlite+aiosqlite:////tmp/crm_loadtest.db"
 
     steps:
       - name: Checkout repository

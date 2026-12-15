@@ -1,0 +1,986 @@
+2026-12-12 13:23:22,335 - main - INFO - === Logging system initialized ===
+2026-12-12 13:23:22,335 - main - INFO - Log file: logs/app_20261212_132322.log
+2026-12-12 13:23:22,335 - main - INFO - Log level: INFO
+2026-12-12 13:23:22,335 - main - INFO - Timestamp: 20261212_132322
+2026-12-12 13:23:22,475 - main - INFO - Included router: routers.activities.router
+2026-12-12 13:23:24,206 - main - INFO - Included router: routers.ai_summary.router
+2026-12-12 13:23:24,244 - main - INFO - Included router: routers.aihub.router
+2026-12-12 13:23:24,260 - main - INFO - Included router: routers.auth.router
+2026-12-12 13:23:24,319 - main - INFO - Included router: routers.companies.router
+2026-12-12 13:23:24,385 - main - INFO - Included router: routers.customers.router
+2026-12-12 13:23:24,386 - main - INFO - Included router: routers.health.router
+2026-12-12 13:23:24,450 - main - INFO - Included router: routers.leads.router
+2026-12-12 13:23:24,506 - main - INFO - Included router: routers.meetings.router
+2026-12-12 13:23:24,530 - main - INFO - Included router: routers.settings.router
+2026-12-12 13:23:24,581 - main - INFO - Included router: routers.storage.router
+2026-12-12 13:23:24,651 - main - INFO - Included router: routers.tasks.router
+2026-12-12 13:23:24,655 - main - INFO - Included router: routers.user.router
+2026-12-12 13:23:24,669 - main - INFO - === Application startup initiated ===
+2026-12-12 13:23:24,669 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-12-12 13:23:24,669 - services.database - INFO - 🔧 Starting database initialization...
+2026-12-12 13:23:24,669 - core.database - INFO - Starting database initialization...
+2026-12-12 13:23:24,669 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-12-12 13:23:24,671 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-12-12 13:23:24,672 - core.database - ERROR - Database not found:./crm_local.db
+2026-12-12 13:23:24,672 - core.database - INFO - Creating async database engine...
+2026-12-12 13:23:24,672 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-12-12 13:23:24,792 - core.database - INFO - Database engine created successfully
+2026-12-12 13:23:24,792 - core.database - INFO - Creating async session maker...
+2026-12-12 13:23:24,796 - core.database - INFO - Async session maker created successfully
+2026-12-12 13:23:24,796 - core.database - INFO - Database connection initialized successfully
+2026-12-12 13:23:24,796 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-12-12 13:23:24,796 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-12-12 13:23:24,796 - core.database - INFO - 🔧 Starting table creation...
+2026-12-12 13:23:24,799 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002641F4AD300>
+2026-12-12 13:23:24,805 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002641F4AD300> completed
+2026-12-12 13:23:24,805 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F476F20>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True)
+2026-12-12 13:23:24,805 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F476F20>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True) completed
+2026-12-12 13:23:24,807 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F476F20>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-12-12 13:23:24,807 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F476F20>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-12-12 13:23:24,807 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,807 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,807 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4998C0>, 'PRAGMA read_uncommitted', [])
+2026-12-12 13:23:24,815 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4998C0>, 'PRAGMA read_uncommitted', []) completed
+2026-12-12 13:23:24,816 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4998C0>)
+2026-12-12 13:23:24,816 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4998C0>) completed
+2026-12-12 13:23:24,816 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4998C0>)
+2026-12-12 13:23:24,816 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4998C0>) completed
+2026-12-12 13:23:24,819 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,820 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,822 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,822 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,824 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4998C0>, 'PRAGMA main.table_info("users")', ())
+2026-12-12 13:23:24,826 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4998C0>, 'PRAGMA main.table_info("users")', ()) completed
+2026-12-12 13:23:24,826 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4998C0>)
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4998C0>) completed
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4998C0>)
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4998C0>) completed
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F498E40>, 'PRAGMA temp.table_info("users")', ())
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F498E40>, 'PRAGMA temp.table_info("users")', ()) completed
+2026-12-12 13:23:24,830 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F498E40>)
+2026-12-12 13:23:24,836 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F498E40>) completed
+2026-12-12 13:23:24,836 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F498E40>)
+2026-12-12 13:23:24,837 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F498E40>) completed
+2026-12-12 13:23:24,837 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F498E40>, 'PRAGMA main.table_info("oidc_states")', ())
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F498E40>, 'PRAGMA main.table_info("oidc_states")', ()) completed
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F498E40>)
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F498E40>) completed
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F498E40>)
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F498E40>) completed
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,839 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,846 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4999C0>, 'PRAGMA temp.table_info("oidc_states")', ())
+2026-12-12 13:23:24,847 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4999C0>, 'PRAGMA temp.table_info("oidc_states")', ()) completed
+2026-12-12 13:23:24,847 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4999C0>)
+2026-12-12 13:23:24,848 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4999C0>) completed
+2026-12-12 13:23:24,849 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4999C0>)
+2026-12-12 13:23:24,849 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4999C0>) completed
+2026-12-12 13:23:24,849 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,853 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,853 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4999C0>, 'PRAGMA main.table_info("activities")', ())
+2026-12-12 13:23:24,853 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4999C0>, 'PRAGMA main.table_info("activities")', ()) completed
+2026-12-12 13:23:24,856 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4999C0>)
+2026-12-12 13:23:24,856 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4999C0>) completed
+2026-12-12 13:23:24,856 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4999C0>)
+2026-12-12 13:23:24,858 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4999C0>) completed
+2026-12-12 13:23:24,858 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,858 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,860 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499A40>, 'PRAGMA temp.table_info("activities")', ())
+2026-12-12 13:23:24,861 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499A40>, 'PRAGMA temp.table_info("activities")', ()) completed
+2026-12-12 13:23:24,861 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499A40>)
+2026-12-12 13:23:24,863 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499A40>) completed
+2026-12-12 13:23:24,863 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499A40>)
+2026-12-12 13:23:24,864 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499A40>) completed
+2026-12-12 13:23:24,864 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,865 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,865 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499A40>, 'PRAGMA main.table_info("companies")', ())
+2026-12-12 13:23:24,865 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499A40>, 'PRAGMA main.table_info("companies")', ()) completed
+2026-12-12 13:23:24,865 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499A40>)
+2026-12-12 13:23:24,869 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499A40>) completed
+2026-12-12 13:23:24,869 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499A40>)
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499A40>) completed
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499AC0>, 'PRAGMA temp.table_info("companies")', ())
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499AC0>, 'PRAGMA temp.table_info("companies")', ()) completed
+2026-12-12 13:23:24,870 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499AC0>)
+2026-12-12 13:23:24,876 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499AC0>) completed
+2026-12-12 13:23:24,876 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499AC0>)
+2026-12-12 13:23:24,876 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499AC0>) completed
+2026-12-12 13:23:24,876 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499AC0>, 'PRAGMA main.table_info("customers")', ())
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499AC0>, 'PRAGMA main.table_info("customers")', ()) completed
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499AC0>)
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499AC0>) completed
+2026-12-12 13:23:24,880 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499AC0>)
+2026-12-12 13:23:24,886 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499AC0>) completed
+2026-12-12 13:23:24,886 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,887 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,887 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499BC0>, 'PRAGMA temp.table_info("customers")', ())
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499BC0>, 'PRAGMA temp.table_info("customers")', ()) completed
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499BC0>)
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499BC0>) completed
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499BC0>)
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499BC0>) completed
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,890 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499BC0>, 'PRAGMA main.table_info("leads")', ())
+2026-12-12 13:23:24,896 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499BC0>, 'PRAGMA main.table_info("leads")', ()) completed
+2026-12-12 13:23:24,896 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499BC0>)
+2026-12-12 13:23:24,896 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499BC0>) completed
+2026-12-12 13:23:24,896 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499BC0>)
+2026-12-12 13:23:24,896 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499BC0>) completed
+2026-12-12 13:23:24,900 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,900 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,900 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499C40>, 'PRAGMA temp.table_info("leads")', ())
+2026-12-12 13:23:24,902 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499C40>, 'PRAGMA temp.table_info("leads")', ()) completed
+2026-12-12 13:23:24,904 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499C40>)
+2026-12-12 13:23:24,904 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499C40>) completed
+2026-12-12 13:23:24,904 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499C40>)
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499C40>) completed
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499C40>, 'PRAGMA main.table_info("meetings")', ())
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499C40>, 'PRAGMA main.table_info("meetings")', ()) completed
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499C40>)
+2026-12-12 13:23:24,906 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499C40>) completed
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499C40>)
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499C40>) completed
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499CC0>, 'PRAGMA temp.table_info("meetings")', ())
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499CC0>, 'PRAGMA temp.table_info("meetings")', ()) completed
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499CC0>)
+2026-12-12 13:23:24,911 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499CC0>) completed
+2026-12-12 13:23:24,916 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499CC0>)
+2026-12-12 13:23:24,916 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499CC0>) completed
+2026-12-12 13:23:24,916 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,916 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,919 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499CC0>, 'PRAGMA main.table_info("tasks")', ())
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499CC0>, 'PRAGMA main.table_info("tasks")', ()) completed
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499CC0>)
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499CC0>) completed
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499CC0>)
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499CC0>) completed
+2026-12-12 13:23:24,920 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'PRAGMA temp.table_info("tasks")', ())
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'PRAGMA temp.table_info("tasks")', ()) completed
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,926 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE users (\n\tid VARCHAR(255) NOT NULL, \n\temail VARCHAR(255) NOT NULL, \n\tname VARCHAR(255), \n\trole VARCHAR(50) NOT NULL, \n\tcreated_at DATETIME DEFAULT CURRENT_TIMESTAMP, \n\tlast_login DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ())
+2026-12-12 13:23:24,946 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE users (\n\tid VARCHAR(255) NOT NULL, \n\temail VARCHAR(255) NOT NULL, \n\tname VARCHAR(255), \n\trole VARCHAR(50) NOT NULL, \n\tcreated_at DATETIME DEFAULT CURRENT_TIMESTAMP, \n\tlast_login DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ()) completed
+2026-12-12 13:23:24,946 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:24,946 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:24,946 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,946 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,950 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_users_id ON users (id)', ())
+2026-12-12 13:23:24,961 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_users_id ON users (id)', ()) completed
+2026-12-12 13:23:24,961 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:24,963 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:24,966 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:24,966 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:24,966 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE oidc_states (\n\tid INTEGER NOT NULL, \n\tstate VARCHAR(255) NOT NULL, \n\tnonce VARCHAR(255) NOT NULL, \n\tcode_verifier VARCHAR(255) NOT NULL, \n\texpires_at DATETIME NOT NULL, \n\tcreated_at DATETIME DEFAULT CURRENT_TIMESTAMP, \n\tPRIMARY KEY (id)\n)\n\n', ())
+2026-12-12 13:23:24,976 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE oidc_states (\n\tid INTEGER NOT NULL, \n\tstate VARCHAR(255) NOT NULL, \n\tnonce VARCHAR(255) NOT NULL, \n\tcode_verifier VARCHAR(255) NOT NULL, \n\texpires_at DATETIME NOT NULL, \n\tcreated_at DATETIME DEFAULT CURRENT_TIMESTAMP, \n\tPRIMARY KEY (id)\n)\n\n', ()) completed
+2026-12-12 13:23:24,990 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,001 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,018 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,030 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,040 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_oidc_states_id ON oidc_states (id)', ())
+2026-12-12 13:23:25,056 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_oidc_states_id ON oidc_states (id)', ()) completed
+2026-12-12 13:23:25,066 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,072 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,091 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,093 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,095 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE UNIQUE INDEX ix_oidc_states_state ON oidc_states (state)', ())
+2026-12-12 13:23:25,106 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE UNIQUE INDEX ix_oidc_states_state ON oidc_states (state)', ()) completed
+2026-12-12 13:23:25,106 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,106 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,108 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,108 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,111 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE activities (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tdescription VARCHAR(500) NOT NULL, \n\trelated_entity VARCHAR(50), \n\trelated_entity_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ())
+2026-12-12 13:23:25,119 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE activities (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttype VARCHAR(50) NOT NULL, \n\tdescription VARCHAR(500) NOT NULL, \n\trelated_entity VARCHAR(50), \n\trelated_entity_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ()) completed
+2026-12-12 13:23:25,132 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,136 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,136 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,138 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,138 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_activities_id ON activities (id)', ())
+2026-12-12 13:23:25,147 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_activities_id ON activities (id)', ()) completed
+2026-12-12 13:23:25,147 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,147 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,153 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,153 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,155 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE companies (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tindustry VARCHAR(100), \n\taddress VARCHAR(500), \n\tphone VARCHAR(50), \n\temail VARCHAR(200), \n\twebsite VARCHAR(300), \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ())
+2026-12-12 13:23:25,161 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, '\nCREATE TABLE companies (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\tindustry VARCHAR(100), \n\taddress VARCHAR(500), \n\tphone VARCHAR(50), \n\temail VARCHAR(200), \n\twebsite VARCHAR(300), \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n', ()) completed
+2026-12-12 13:23:25,161 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,166 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,167 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,167 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,167 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_companies_id ON companies (id)', ())
+2026-12-12 13:23:25,176 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_companies_id ON companies (id)', ()) completed
+2026-12-12 13:23:25,176 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,176 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,176 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,181 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,181 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE customers (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\temail VARCHAR(200) NOT NULL, \n\tphone VARCHAR(50), \n\tcompany_id INTEGER, \n\tstatus VARCHAR(50) DEFAULT 'active', \n\tpriority INTEGER DEFAULT '3', \n\tnotes VARCHAR, \n\tsource VARCHAR(100), \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ())
+2026-12-12 13:23:25,190 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE customers (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\temail VARCHAR(200) NOT NULL, \n\tphone VARCHAR(50), \n\tcompany_id INTEGER, \n\tstatus VARCHAR(50) DEFAULT 'active', \n\tpriority INTEGER DEFAULT '3', \n\tnotes VARCHAR, \n\tsource VARCHAR(100), \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ()) completed
+2026-12-12 13:23:25,190 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,190 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,190 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,190 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,195 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_customers_id ON customers (id)', ())
+2026-12-12 13:23:25,203 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_customers_id ON customers (id)', ()) completed
+2026-12-12 13:23:25,204 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,206 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,206 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,208 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,209 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE leads (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\temail VARCHAR(200) NOT NULL, \n\tphone VARCHAR(50), \n\tstatus VARCHAR(50) DEFAULT 'new', \n\tpriority VARCHAR(20) DEFAULT 'medium', \n\tsource VARCHAR(100), \n\tassigned_to VARCHAR(200), \n\tcompany_name VARCHAR(200), \n\tnotes VARCHAR, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ())
+2026-12-12 13:23:25,218 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE leads (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\tname VARCHAR(200) NOT NULL, \n\temail VARCHAR(200) NOT NULL, \n\tphone VARCHAR(50), \n\tstatus VARCHAR(50) DEFAULT 'new', \n\tpriority VARCHAR(20) DEFAULT 'medium', \n\tsource VARCHAR(100), \n\tassigned_to VARCHAR(200), \n\tcompany_name VARCHAR(200), \n\tnotes VARCHAR, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ()) completed
+2026-12-12 13:23:25,218 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,220 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,220 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,222 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,222 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_leads_id ON leads (id)', ())
+2026-12-12 13:23:25,227 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_leads_id ON leads (id)', ()) completed
+2026-12-12 13:23:25,227 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,227 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,234 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,236 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,236 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE meetings (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttitle VARCHAR(300) NOT NULL, \n\tdescription VARCHAR, \n\tmeeting_date DATETIME NOT NULL, \n\tduration_minutes INTEGER DEFAULT '30', \n\tlocation VARCHAR(300), \n\tattendees VARCHAR, \n\tstatus VARCHAR(50) DEFAULT 'scheduled', \n\trelated_customer_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ())
+2026-12-12 13:23:25,236 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE meetings (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttitle VARCHAR(300) NOT NULL, \n\tdescription VARCHAR, \n\tmeeting_date DATETIME NOT NULL, \n\tduration_minutes INTEGER DEFAULT '30', \n\tlocation VARCHAR(300), \n\tattendees VARCHAR, \n\tstatus VARCHAR(50) DEFAULT 'scheduled', \n\trelated_customer_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ()) completed
+2026-12-12 13:23:25,246 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,246 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,246 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,246 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,246 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_meetings_id ON meetings (id)', ())
+2026-12-12 13:23:25,256 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_meetings_id ON meetings (id)', ()) completed
+2026-12-12 13:23:25,256 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,256 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,261 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,261 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,261 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE tasks (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttitle VARCHAR(300) NOT NULL, \n\tdescription VARCHAR, \n\tstatus VARCHAR(50) DEFAULT 'todo', \n\tpriority VARCHAR(20) DEFAULT 'medium', \n\tdeadline DATE, \n\tassigned_to VARCHAR(200), \n\trelated_customer_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ())
+2026-12-12 13:23:25,270 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, "\nCREATE TABLE tasks (\n\tid INTEGER NOT NULL, \n\tuser_id VARCHAR NOT NULL, \n\ttitle VARCHAR(300) NOT NULL, \n\tdescription VARCHAR, \n\tstatus VARCHAR(50) DEFAULT 'todo', \n\tpriority VARCHAR(20) DEFAULT 'medium', \n\tdeadline DATE, \n\tassigned_to VARCHAR(200), \n\trelated_customer_id INTEGER, \n\tcreated_at DATETIME, \n\tupdated_at DATETIME, \n\tPRIMARY KEY (id)\n)\n\n", ()) completed
+2026-12-12 13:23:25,270 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,270 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,270 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,270 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,276 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_tasks_id ON tasks (id)', ())
+2026-12-12 13:23:25,284 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F499D40>, 'CREATE INDEX ix_tasks_id ON tasks (id)', ()) completed
+2026-12-12 13:23:25,284 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>)
+2026-12-12 13:23:25,286 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F499D40>) completed
+2026-12-12 13:23:25,287 - core.database - INFO - Tables initialized successfully
+2026-12-12 13:23:25,287 - core.database - DEBUG - [DB_OP] Create tables completed in 0.4912s
+2026-12-12 13:23:25,287 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,290 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,290 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,290 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,293 - services.database - INFO - 🔧 Table creation completed
+2026-12-12 13:23:25,293 - services.database - INFO - Database initialized successfully
+2026-12-12 13:23:25,293 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.6240s
+2026-12-12 13:23:25,293 - services.mock_data - INFO - Processing mock data file activities.json for table activities
+2026-12-12 13:23:25,296 - services.mock_data - INFO - Processing mock data file companies.json for table companies
+2026-12-12 13:23:25,296 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,297 - services.mock_data - INFO - Processing mock data file customers.json for table customers
+2026-12-12 13:23:25,297 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,297 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002641F4AF380>
+2026-12-12 13:23:25,299 - services.mock_data - INFO - Processing mock data file leads.json for table leads
+2026-12-12 13:23:25,299 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002641F4AF6A0>
+2026-12-12 13:23:25,299 - services.mock_data - INFO - Processing mock data file meetings.json for table meetings
+2026-12-12 13:23:25,299 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002641F4AF7E0>
+2026-12-12 13:23:25,299 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002641F4AF380> completed
+2026-12-12 13:23:25,302 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002641F4AF6A0> completed
+2026-12-12 13:23:25,303 - aiosqlite - DEBUG - executing <function connect.<locals>.connector at 0x000002641F4AF880>
+2026-12-12 13:23:25,303 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'SELECT 1', [])
+2026-12-12 13:23:25,303 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B6980>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True)
+2026-12-12 13:23:25,303 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7100>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True)
+2026-12-12 13:23:25,306 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002641F4AF7E0> completed
+2026-12-12 13:23:25,306 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'SELECT 1', []) completed
+2026-12-12 13:23:25,306 - aiosqlite - DEBUG - operation <function connect.<locals>.connector at 0x000002641F4AF880> completed
+2026-12-12 13:23:25,306 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B6980>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True) completed
+2026-12-12 13:23:25,309 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7100>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True) completed
+2026-12-12 13:23:25,309 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7790>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True)
+2026-12-12 13:23:25,310 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,310 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7D30>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True)
+2026-12-12 13:23:25,310 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B6980>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-12-12 13:23:25,311 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7100>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-12-12 13:23:25,311 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7790>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True) completed
+2026-12-12 13:23:25,311 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,311 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7D30>, 'regexp', 2, <function SQLiteDialect_pysqlite.on_connect.<locals>.regexp at 0x000002641F4AC4A0>, deterministic=True) completed
+2026-12-12 13:23:25,311 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B6980>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-12-12 13:23:25,315 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7100>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-12-12 13:23:25,316 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7790>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-12-12 13:23:25,316 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,318 - aiosqlite - DEBUG - executing functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7D30>, 'floor', 1, <built-in function floor>, deterministic=True)
+2026-12-12 13:23:25,318 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,318 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,320 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7790>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-12-12 13:23:25,320 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,320 - aiosqlite - DEBUG - operation functools.partial(<built-in method create_function of sqlite3.Connection object at 0x000002641F4B7D30>, 'floor', 1, <built-in function floor>, deterministic=True) completed
+2026-12-12 13:23:25,320 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,327 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,327 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,327 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,327 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,327 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, 'PRAGMA main.table_xinfo("companies")', ())
+2026-12-12 13:23:25,329 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC5C0>, 'PRAGMA main.table_xinfo("customers")', ())
+2026-12-12 13:23:25,329 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,329 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,329 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,332 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'PRAGMA main.table_xinfo("leads")', ())
+2026-12-12 13:23:25,332 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC240>, 'PRAGMA main.table_xinfo("activities")', ())
+2026-12-12 13:23:25,332 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, 'PRAGMA main.table_xinfo("meetings")', ())
+2026-12-12 13:23:25,332 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, 'PRAGMA main.table_xinfo("companies")', ()) completed
+2026-12-12 13:23:25,332 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC5C0>, 'PRAGMA main.table_xinfo("customers")', ()) completed
+2026-12-12 13:23:25,334 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'PRAGMA main.table_xinfo("leads")', ()) completed
+2026-12-12 13:23:25,336 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC240>, 'PRAGMA main.table_xinfo("activities")', ()) completed
+2026-12-12 13:23:25,337 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,337 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC5C0>)
+2026-12-12 13:23:25,337 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,337 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, 'PRAGMA main.table_xinfo("meetings")', ()) completed
+2026-12-12 13:23:25,337 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC240>)
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC5C0>) completed
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC5C0>)
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,341 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC240>) completed
+2026-12-12 13:23:25,346 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,346 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,346 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC5C0>) completed
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC240>)
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC240>) completed
+2026-12-12 13:23:25,348 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,353 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,353 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,353 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,355 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,356 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,356 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,356 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',))
+2026-12-12 13:23:25,356 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4ECC40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',))
+2026-12-12 13:23:25,359 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,360 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',))
+2026-12-12 13:23:25,360 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4ECC40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',)) completed
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',))
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',)) completed
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',))
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4ECC40>)
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',)) completed
+2026-12-12 13:23:25,361 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,365 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',)) completed
+2026-12-12 13:23:25,365 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,366 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',)) completed
+2026-12-12 13:23:25,366 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4ECC40>) completed
+2026-12-12 13:23:25,367 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC240>)
+2026-12-12 13:23:25,368 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,369 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,370 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4ECC40>)
+2026-12-12 13:23:25,370 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,370 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC240>) completed
+2026-12-12 13:23:25,373 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,375 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4ECC40>) completed
+2026-12-12 13:23:25,375 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,376 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,376 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC240>)
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC240>) completed
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,377 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,382 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,382 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,382 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,384 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.foreign_key_list("companies")', ())
+2026-12-12 13:23:25,384 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,385 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,385 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, 'PRAGMA main.foreign_key_list("customers")', ())
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.foreign_key_list("companies")', ()) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'PRAGMA main.foreign_key_list("activities")', ())
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFE40>, 'PRAGMA main.foreign_key_list("leads")', ())
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4C7B40>, 'PRAGMA main.foreign_key_list("customers")', ()) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, 'PRAGMA main.foreign_key_list("meetings")', ())
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4997C0>, 'PRAGMA main.foreign_key_list("activities")', ()) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFE40>, 'PRAGMA main.foreign_key_list("leads")', ()) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EC6C0>, 'PRAGMA main.foreign_key_list("meetings")', ()) completed
+2026-12-12 13:23:25,387 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFE40>)
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>)
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFE40>) completed
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,396 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>)
+2026-12-12 13:23:25,402 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFE40>)
+2026-12-12 13:23:25,402 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4C7B40>) completed
+2026-12-12 13:23:25,403 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,403 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>)
+2026-12-12 13:23:25,403 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4997C0>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFE40>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EC6C0>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFF40>, 'PRAGMA temp.foreign_key_list("companies")', ())
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA temp.foreign_key_list("customers")', ())
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, 'PRAGMA temp.foreign_key_list("activities")', ())
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFF40>, 'PRAGMA temp.foreign_key_list("companies")', ()) completed
+2026-12-12 13:23:25,406 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA temp.foreign_key_list("leads")', ())
+2026-12-12 13:23:25,416 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504440>, 'PRAGMA temp.foreign_key_list("meetings")', ())
+2026-12-12 13:23:25,416 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA temp.foreign_key_list("customers")', ()) completed
+2026-12-12 13:23:25,417 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, 'PRAGMA temp.foreign_key_list("activities")', ()) completed
+2026-12-12 13:23:25,417 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFF40>)
+2026-12-12 13:23:25,419 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504440>, 'PRAGMA temp.foreign_key_list("meetings")', ()) completed
+2026-12-12 13:23:25,419 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA temp.foreign_key_list("leads")', ()) completed
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFF40>) completed
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504440>)
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,420 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFF40>)
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504440>) completed
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504440>)
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFF40>) completed
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,426 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504440>) completed
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,433 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,436 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFB40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',))
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',))
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504440>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',))
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',))
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFB40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',)) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',)) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504440>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',)) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',))
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFB40>)
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',)) completed
+2026-12-12 13:23:25,437 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,446 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504440>)
+2026-12-12 13:23:25,446 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,446 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFB40>) completed
+2026-12-12 13:23:25,446 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',)) completed
+2026-12-12 13:23:25,449 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFB40>)
+2026-12-12 13:23:25,449 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,451 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504440>) completed
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFB40>) completed
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,452 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504440>)
+2026-12-12 13:23:25,456 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504440>) completed
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,457 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_list("companies")', ())
+2026-12-12 13:23:25,461 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,465 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,465 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,465 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_list("customers")', ())
+2026-12-12 13:23:25,466 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5042C0>, 'PRAGMA main.index_list("activities")', ())
+2026-12-12 13:23:25,466 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_list("meetings")', ())
+2026-12-12 13:23:25,466 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_list("companies")', ()) completed
+2026-12-12 13:23:25,466 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,470 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_list("customers")', ()) completed
+2026-12-12 13:23:25,470 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5042C0>, 'PRAGMA main.index_list("activities")', ()) completed
+2026-12-12 13:23:25,470 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,471 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_list("meetings")', ()) completed
+2026-12-12 13:23:25,471 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, 'PRAGMA main.index_list("leads")', ())
+2026-12-12 13:23:25,471 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,471 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5042C0>)
+2026-12-12 13:23:25,473 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,473 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,473 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,473 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5042C0>) completed
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504340>, 'PRAGMA main.index_list("leads")', ()) completed
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5042C0>)
+2026-12-12 13:23:25,476 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,481 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,481 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,481 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,482 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5042C0>) completed
+2026-12-12 13:23:25,482 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,482 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,482 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>)
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_info("ix_customers_id")', ())
+2026-12-12 13:23:25,487 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504340>) completed
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5042C0>, 'PRAGMA main.index_info("ix_companies_id")', ())
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_info("ix_activities_id")', ())
+2026-12-12 13:23:25,489 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,493 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_info("ix_customers_id")', ()) completed
+2026-12-12 13:23:25,493 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_info("ix_meetings_id")', ())
+2026-12-12 13:23:25,494 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5042C0>, 'PRAGMA main.index_info("ix_companies_id")', ()) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_info("ix_activities_id")', ()) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5042C0>)
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_info("ix_leads_id")', ())
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_info("ix_meetings_id")', ()) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5042C0>) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_info("ix_leads_id")', ()) completed
+2026-12-12 13:23:25,496 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5042C0>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5042C0>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,506 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,516 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_list("companies")', ())
+2026-12-12 13:23:25,521 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,521 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504740>, 'PRAGMA main.index_list("customers")', ())
+2026-12-12 13:23:25,521 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,524 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,525 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_list("activities")', ())
+2026-12-12 13:23:25,526 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_list("companies")', ()) completed
+2026-12-12 13:23:25,526 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_list("meetings")', ())
+2026-12-12 13:23:25,526 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504740>, 'PRAGMA main.index_list("customers")', ()) completed
+2026-12-12 13:23:25,526 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,528 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,528 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504740>)
+2026-12-12 13:23:25,528 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_list("activities")', ()) completed
+2026-12-12 13:23:25,528 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_list("leads")', ())
+2026-12-12 13:23:25,528 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_list("meetings")', ()) completed
+2026-12-12 13:23:25,530 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,530 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,530 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504740>) completed
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_list("leads")', ()) completed
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,532 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504740>)
+2026-12-12 13:23:25,536 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,536 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,536 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,536 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,536 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504740>) completed
+2026-12-12 13:23:25,539 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,541 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,541 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,543 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,543 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,544 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,544 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,546 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_info("ix_companies_id")', ())
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_info("ix_customers_id")', ())
+2026-12-12 13:23:25,547 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, 'PRAGMA main.index_info("ix_companies_id")', ()) completed
+2026-12-12 13:23:25,552 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_info("ix_meetings_id")', ())
+2026-12-12 13:23:25,552 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504AC0>, 'PRAGMA main.index_info("ix_activities_id")', ())
+2026-12-12 13:23:25,552 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,554 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, 'PRAGMA main.index_info("ix_customers_id")', ()) completed
+2026-12-12 13:23:25,554 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504AC0>, 'PRAGMA main.index_info("ix_activities_id")', ()) completed
+2026-12-12 13:23:25,554 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, 'PRAGMA main.index_info("ix_meetings_id")', ()) completed
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504AC0>)
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_info("ix_leads_id")', ())
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,571 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504AC0>) completed
+2026-12-12 13:23:25,574 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5043C0>, 'PRAGMA main.index_info("ix_leads_id")', ()) completed
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504AC0>)
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,575 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,579 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504AC0>) completed
+2026-12-12 13:23:25,579 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,580 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,580 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,580 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,580 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>)
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,582 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,585 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5043C0>) completed
+2026-12-12 13:23:25,586 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,586 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,586 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',))
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',))
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',))
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504AC0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',))
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('customers',)) completed
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F5041C0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('meetings',)) completed
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F4EFD40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('activities',)) completed
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504AC0>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('companies',)) completed
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504D40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',))
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504AC0>)
+2026-12-12 13:23:25,588 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,596 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F504D40>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('leads',)) completed
+2026-12-12 13:23:25,596 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,598 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,598 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>)
+2026-12-12 13:23:25,598 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504AC0>) completed
+2026-12-12 13:23:25,600 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504D40>)
+2026-12-12 13:23:25,600 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>)
+2026-12-12 13:23:25,600 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>)
+2026-12-12 13:23:25,600 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504AC0>)
+2026-12-12 13:23:25,600 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504240>) completed
+2026-12-12 13:23:25,608 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F504D40>) completed
+2026-12-12 13:23:25,608 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F5041C0>) completed
+2026-12-12 13:23:25,613 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F4EFD40>) completed
+2026-12-12 13:23:25,616 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504AC0>) completed
+2026-12-12 13:23:25,619 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,619 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504D40>)
+2026-12-12 13:23:25,619 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,622 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,623 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,623 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,623 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F504D40>) completed
+2026-12-12 13:23:25,623 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,626 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,626 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,626 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT count(*) AS count_1 \nFROM customers', ())
+2026-12-12 13:23:25,626 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,626 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B8C0>, 'SELECT count(*) AS count_1 \nFROM meetings', ())
+2026-12-12 13:23:25,631 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F401D40>, 'SELECT count(*) AS count_1 \nFROM activities', ())
+2026-12-12 13:23:25,631 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B740>, 'SELECT count(*) AS count_1 \nFROM companies', ())
+2026-12-12 13:23:25,633 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT count(*) AS count_1 \nFROM customers', ()) completed
+2026-12-12 13:23:25,633 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,633 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B8C0>, 'SELECT count(*) AS count_1 \nFROM meetings', ()) completed
+2026-12-12 13:23:25,633 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F401D40>, 'SELECT count(*) AS count_1 \nFROM activities', ()) completed
+2026-12-12 13:23:25,633 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,636 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B740>, 'SELECT count(*) AS count_1 \nFROM companies', ()) completed
+2026-12-12 13:23:25,636 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F401EC0>, 'SELECT count(*) AS count_1 \nFROM leads', ())
+2026-12-12 13:23:25,636 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B8C0>)
+2026-12-12 13:23:25,636 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F401D40>)
+2026-12-12 13:23:25,638 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,640 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B740>)
+2026-12-12 13:23:25,641 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F401EC0>, 'SELECT count(*) AS count_1 \nFROM leads', ()) completed
+2026-12-12 13:23:25,642 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B8C0>) completed
+2026-12-12 13:23:25,642 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,642 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F401D40>) completed
+2026-12-12 13:23:25,644 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F401EC0>)
+2026-12-12 13:23:25,644 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B8C0>)
+2026-12-12 13:23:25,645 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B740>) completed
+2026-12-12 13:23:25,645 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,645 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401D40>)
+2026-12-12 13:23:25,646 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B8C0>) completed
+2026-12-12 13:23:25,646 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F401EC0>) completed
+2026-12-12 13:23:25,646 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>)
+2026-12-12 13:23:25,646 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401D40>) completed
+2026-12-12 13:23:25,650 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,650 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401EC0>)
+2026-12-12 13:23:25,650 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>) completed
+2026-12-12 13:23:25,650 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,650 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401EC0>) completed
+2026-12-12 13:23:25,653 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,656 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,658 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,659 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,660 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,661 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DE240>, 'INSERT INTO customers (user_id, name, email, phone, company_id, status, priority, notes, source) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'John Smith', 'john.smith@acmecorp.com', '+1-555-1001', 1, 'active', 5, 'Key decision maker. Interested in enterprise plan. Had demo on June 15. Follow up needed.', 'Website'), ('957639', 'Sarah Johnson', 'sarah.j@globaltech.com', '+1-555-1002', 2, 'active', 4, 'Technical lead. Evaluating our API integration capabilities.', 'Referral'), ('957639', 'Mike Chen', 'mike.chen@sunrisehealth.com', '+1-555-1003', 3, 'active', 3, 'Needs HIPAA compliance documentation before proceeding.', 'Conference'), ('957639', 'Emily Davis', 'emily.d@peakfinancial.com', '+1-555-1004', 4, 'inactive', 2, 'Contract ended Q1. Possible renewal in Q3.', 'Cold Call'), ('957639', 'Robert Wilson', 'r.wilson@greenenergy.com', '+1-555-1005', 5, 'active', 4, 'Expanding team. Looking for bulk licensing options.', 'LinkedIn')])
+2026-12-12 13:23:25,661 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,661 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,661 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DC340>, 'INSERT INTO meetings (user_id, title, description, meeting_date, duration_minutes, location, attendees, status, related_customer_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Enterprise Plan Demo - Acme Corp', 'Product demo for John Smith and team', '2026-07-08 10:00:00.000000', 60, 'Zoom', 'John Smith, Sales Team', 'scheduled', 1), ('957639', 'API Integration Discussion - GlobalTech', 'Technical deep dive on API capabilities', '2026-07-09 14:00:00.000000', 45, 'Google Meet', 'Sarah Johnson, Engineering', 'scheduled', 2), ('957639', 'Quarterly Review - Green Energy', 'Review Q2 usage and discuss expansion', '2026-07-11 11:00:00.000000', 30, 'Office', 'Robert Wilson, Account Manager', 'scheduled', 5), ('957639', 'Onboarding Kickoff - DataFlow', 'Initial onboarding session', '2026-07-15 09:00:00.000000', 90, 'Zoom', 'Jennifer Martinez, Customer Success', 'scheduled', 5), ('957639', 'Contract Renewal Discussion - Peak Financial', 'Discuss renewal terms and pricing', '2026-07-07 15:00:00.000000', 30, 'Phone', 'Emily Davis, Account Manager', 'completed', 4)])
+2026-12-12 13:23:25,666 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,666 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F401D40>, 'INSERT INTO activities (user_id, type, description, related_entity, related_entity_id) VALUES (?, ?, ?, ?, ?)', [('957639', 'customer_added', 'New customer John Smith added from Acme Corp', 'customers', 1), ('957639', 'lead_converted', 'Lead Jennifer Martinez converted to customer', 'leads', 5), ('957639', 'meeting_scheduled', 'Demo scheduled with Acme Corp for July 8', 'meetings', 1), ('957639', 'task_completed', 'Renewal proposal sent to Emily Davis', 'tasks', 3), ('957639', 'lead_added', 'New lead Alice Brown from TechStart Inc', 'leads', 1)])
+2026-12-12 13:23:25,666 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F42B740>, 'INSERT INTO companies (user_id, name, industry, address, phone, email, website) VALUES (?, ?, ?, ?, ?, ?, ?)', [('957639', 'Acme Corp', 'Technology', '123 Tech Blvd, San Francisco, CA', '+1-555-0101', 'info@acmecorp.com', 'https://acmecorp.com'), ('957639', 'GlobalTech Solutions', 'Software', '456 Innovation Dr, Austin, TX', '+1-555-0102', 'contact@globaltech.com', 'https://globaltech.com'), ('957639', 'Sunrise Healthcare', 'Healthcare', '789 Medical Center Way, Boston, MA', '+1-555-0103', 'admin@sunrisehealth.com', 'https://sunrisehealth.com'), ('957639', 'Peak Financial', 'Finance', '321 Wall St, New York, NY', '+1-555-0104', 'info@peakfinancial.com', 'https://peakfinancial.com'), ('957639', 'Green Energy Co', 'Energy', '654 Solar Ave, Denver, CO', '+1-555-0105', 'hello@greenenergy.com', 'https://greenenergy.com')])
+2026-12-12 13:23:25,666 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DE240>, 'INSERT INTO customers (user_id, name, email, phone, company_id, status, priority, notes, source) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'John Smith', 'john.smith@acmecorp.com', '+1-555-1001', 1, 'active', 5, 'Key decision maker. Interested in enterprise plan. Had demo on June 15. Follow up needed.', 'Website'), ('957639', 'Sarah Johnson', 'sarah.j@globaltech.com', '+1-555-1002', 2, 'active', 4, 'Technical lead. Evaluating our API integration capabilities.', 'Referral'), ('957639', 'Mike Chen', 'mike.chen@sunrisehealth.com', '+1-555-1003', 3, 'active', 3, 'Needs HIPAA compliance documentation before proceeding.', 'Conference'), ('957639', 'Emily Davis', 'emily.d@peakfinancial.com', '+1-555-1004', 4, 'inactive', 2, 'Contract ended Q1. Possible renewal in Q3.', 'Cold Call'), ('957639', 'Robert Wilson', 'r.wilson@greenenergy.com', '+1-555-1005', 5, 'active', 4, 'Expanding team. Looking for bulk licensing options.', 'LinkedIn')]) completed
+2026-12-12 13:23:25,666 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F401EC0>, 'INSERT INTO leads (user_id, name, email, phone, status, priority, source, assigned_to, company_name, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Alice Brown', 'alice.b@techstart.io', '+1-555-2001', 'new', 'high', 'Website', 'Sales Team', 'TechStart Inc', 'Downloaded whitepaper. Requested pricing info.'), ('957639', 'David Lee', 'david.lee@innovate.co', '+1-555-2002', 'contacted', 'medium', 'LinkedIn', 'John Doe', 'Innovate Co', 'Initial call completed. Scheduling demo.'), ('957639', 'Lisa Wang', 'lisa.w@cloudnine.com', '+1-555-2003', 'qualified', 'high', 'Referral', 'Jane Smith', 'CloudNine Systems', 'Budget approved. Decision expected this month.'), ('957639', 'Tom Harris', 'tom.h@retailplus.com', '+1-555-2004', 'new', 'low', 'Cold Call', 'Sales Team', 'RetailPlus', 'Left voicemail. Will try again next week.'), ('957639', 'Jennifer Martinez', 'j.martinez@dataflow.io', '+1-555-2005', 'won', 'high', 'Conference', 'John Doe', 'DataFlow Analytics', 'Contract signed. Onboarding scheduled.')])
+2026-12-12 13:23:25,669 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,672 - services.mock_data - INFO - Inserted 5 mock records into customers
+2026-12-12 13:23:25,672 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,675 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,676 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,682 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,682 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,682 - services.mock_data - INFO - Processing mock data file tasks.json for table tasks
+2026-12-12 13:23:25,686 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F401D40>, 'INSERT INTO activities (user_id, type, description, related_entity, related_entity_id) VALUES (?, ?, ?, ?, ?)', [('957639', 'customer_added', 'New customer John Smith added from Acme Corp', 'customers', 1), ('957639', 'lead_converted', 'Lead Jennifer Martinez converted to customer', 'leads', 5), ('957639', 'meeting_scheduled', 'Demo scheduled with Acme Corp for July 8', 'meetings', 1), ('957639', 'task_completed', 'Renewal proposal sent to Emily Davis', 'tasks', 3), ('957639', 'lead_added', 'New lead Alice Brown from TechStart Inc', 'leads', 1)]) completed
+2026-12-12 13:23:25,686 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,686 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401D40>)
+2026-12-12 13:23:25,686 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,689 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401D40>) completed
+2026-12-12 13:23:25,689 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT 1', [])
+2026-12-12 13:23:25,689 - services.mock_data - INFO - Inserted 5 mock records into activities
+2026-12-12 13:23:25,691 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT 1', []) completed
+2026-12-12 13:23:25,691 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,692 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,693 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,694 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,696 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,697 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,699 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,699 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,703 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.table_xinfo("tasks")', ())
+2026-12-12 13:23:25,705 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>)
+2026-12-12 13:23:25,706 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F401EC0>, 'INSERT INTO leads (user_id, name, email, phone, status, priority, source, assigned_to, company_name, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Alice Brown', 'alice.b@techstart.io', '+1-555-2001', 'new', 'high', 'Website', 'Sales Team', 'TechStart Inc', 'Downloaded whitepaper. Requested pricing info.'), ('957639', 'David Lee', 'david.lee@innovate.co', '+1-555-2002', 'contacted', 'medium', 'LinkedIn', 'John Doe', 'Innovate Co', 'Initial call completed. Scheduling demo.'), ('957639', 'Lisa Wang', 'lisa.w@cloudnine.com', '+1-555-2003', 'qualified', 'high', 'Referral', 'Jane Smith', 'CloudNine Systems', 'Budget approved. Decision expected this month.'), ('957639', 'Tom Harris', 'tom.h@retailplus.com', '+1-555-2004', 'new', 'low', 'Cold Call', 'Sales Team', 'RetailPlus', 'Left voicemail. Will try again next week.'), ('957639', 'Jennifer Martinez', 'j.martinez@dataflow.io', '+1-555-2005', 'won', 'high', 'Conference', 'John Doe', 'DataFlow Analytics', 'Contract signed. Onboarding scheduled.')]) completed
+2026-12-12 13:23:25,708 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F476F20>) completed
+2026-12-12 13:23:25,710 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.table_xinfo("tasks")', ()) completed
+2026-12-12 13:23:25,710 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401EC0>)
+2026-12-12 13:23:25,712 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,712 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F401EC0>) completed
+2026-12-12 13:23:25,714 - services.mock_data - INFO - Inserted 5 mock records into leads
+2026-12-12 13:23:25,714 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,714 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,716 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,716 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,718 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,719 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,719 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',))
+2026-12-12 13:23:25,725 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,726 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7790>)
+2026-12-12 13:23:25,727 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7790>) completed
+2026-12-12 13:23:25,738 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DC340>, 'INSERT INTO meetings (user_id, title, description, meeting_date, duration_minutes, location, attendees, status, related_customer_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Enterprise Plan Demo - Acme Corp', 'Product demo for John Smith and team', '2026-07-08 10:00:00.000000', 60, 'Zoom', 'John Smith, Sales Team', 'scheduled', 1), ('957639', 'API Integration Discussion - GlobalTech', 'Technical deep dive on API capabilities', '2026-07-09 14:00:00.000000', 45, 'Google Meet', 'Sarah Johnson, Engineering', 'scheduled', 2), ('957639', 'Quarterly Review - Green Energy', 'Review Q2 usage and discuss expansion', '2026-07-11 11:00:00.000000', 30, 'Office', 'Robert Wilson, Account Manager', 'scheduled', 5), ('957639', 'Onboarding Kickoff - DataFlow', 'Initial onboarding session', '2026-07-15 09:00:00.000000', 90, 'Zoom', 'Jennifer Martinez, Customer Success', 'scheduled', 5), ('957639', 'Contract Renewal Discussion - Peak Financial', 'Discuss renewal terms and pricing', '2026-07-07 15:00:00.000000', 30, 'Phone', 'Emily Davis, Account Manager', 'completed', 4)]) completed
+2026-12-12 13:23:25,741 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DC340>)
+2026-12-12 13:23:25,741 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DC340>) completed
+2026-12-12 13:23:25,741 - services.mock_data - INFO - Inserted 5 mock records into meetings
+2026-12-12 13:23:25,743 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,760 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,760 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7D30>)
+2026-12-12 13:23:25,762 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',)) completed
+2026-12-12 13:23:25,762 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7D30>) completed
+2026-12-12 13:23:25,764 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,766 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F42B740>, 'INSERT INTO companies (user_id, name, industry, address, phone, email, website) VALUES (?, ?, ?, ?, ?, ?, ?)', [('957639', 'Acme Corp', 'Technology', '123 Tech Blvd, San Francisco, CA', '+1-555-0101', 'info@acmecorp.com', 'https://acmecorp.com'), ('957639', 'GlobalTech Solutions', 'Software', '456 Innovation Dr, Austin, TX', '+1-555-0102', 'contact@globaltech.com', 'https://globaltech.com'), ('957639', 'Sunrise Healthcare', 'Healthcare', '789 Medical Center Way, Boston, MA', '+1-555-0103', 'admin@sunrisehealth.com', 'https://sunrisehealth.com'), ('957639', 'Peak Financial', 'Finance', '321 Wall St, New York, NY', '+1-555-0104', 'info@peakfinancial.com', 'https://peakfinancial.com'), ('957639', 'Green Energy Co', 'Energy', '654 Solar Ave, Denver, CO', '+1-555-0105', 'hello@greenenergy.com', 'https://greenenergy.com')]) completed
+2026-12-12 13:23:25,766 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>)
+2026-12-12 13:23:25,766 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,768 - services.mock_data - INFO - Inserted 5 mock records into companies
+2026-12-12 13:23:25,768 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>) completed
+2026-12-12 13:23:25,768 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,770 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,772 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,774 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,776 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,776 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B740>, 'PRAGMA main.foreign_key_list("tasks")', ())
+2026-12-12 13:23:25,778 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F42B740>, 'PRAGMA main.foreign_key_list("tasks")', ()) completed
+2026-12-12 13:23:25,778 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B740>)
+2026-12-12 13:23:25,778 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F42B740>) completed
+2026-12-12 13:23:25,778 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>)
+2026-12-12 13:23:25,782 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F42B740>) completed
+2026-12-12 13:23:25,782 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,782 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,783 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B6980>)
+2026-12-12 13:23:25,783 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,785 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B6980>) completed
+2026-12-12 13:23:25,786 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA temp.foreign_key_list("tasks")', ())
+2026-12-12 13:23:25,786 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA temp.foreign_key_list("tasks")', ()) completed
+2026-12-12 13:23:25,786 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,786 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,786 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,790 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,791 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,791 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,791 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',))
+2026-12-12 13:23:25,791 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',)) completed
+2026-12-12 13:23:25,793 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,794 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,794 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,794 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,796 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,796 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,796 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_list("tasks")', ())
+2026-12-12 13:23:25,798 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_list("tasks")', ()) completed
+2026-12-12 13:23:25,799 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,799 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,801 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,801 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,802 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,803 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,803 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_info("ix_tasks_id")', ())
+2026-12-12 13:23:25,805 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_info("ix_tasks_id")', ()) completed
+2026-12-12 13:23:25,806 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,808 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,808 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,809 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,810 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_list("tasks")', ())
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_list("tasks")', ()) completed
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,811 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,816 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,816 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_info("ix_tasks_id")', ())
+2026-12-12 13:23:25,818 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'PRAGMA main.index_info("ix_tasks_id")', ()) completed
+2026-12-12 13:23:25,819 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,819 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,819 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,819 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,823 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,823 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,825 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',))
+2026-12-12 13:23:25,826 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, "SELECT sql FROM  (SELECT * FROM sqlite_master UNION ALL   SELECT * FROM sqlite_temp_master) WHERE name = ? AND type in ('table', 'view')", ('tasks',)) completed
+2026-12-12 13:23:25,826 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,826 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,826 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,826 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,833 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,833 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,834 - aiosqlite - DEBUG - executing functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT count(*) AS count_1 \nFROM tasks', ())
+2026-12-12 13:23:25,836 - aiosqlite - DEBUG - operation functools.partial(<built-in method execute of sqlite3.Cursor object at 0x000002641F3DE240>, 'SELECT count(*) AS count_1 \nFROM tasks', ()) completed
+2026-12-12 13:23:25,838 - aiosqlite - DEBUG - executing functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,840 - aiosqlite - DEBUG - operation functools.partial(<built-in method fetchall of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,842 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,842 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,851 - aiosqlite - DEBUG - executing functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,851 - aiosqlite - DEBUG - operation functools.partial(<built-in method cursor of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,851 - aiosqlite - DEBUG - executing functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DE240>, 'INSERT INTO tasks (user_id, title, description, status, priority, deadline, assigned_to, related_customer_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Follow up with John Smith on enterprise plan', 'Send pricing proposal and schedule follow-up call', 'todo', 'high', '2026-07-10', 'Sales Team', 1), ('957639', 'Prepare HIPAA compliance docs for Sunrise Healthcare', 'Compile all HIPAA-related documentation for Mike Chen', 'todo', 'high', '2026-07-08', 'Legal Team', 3), ('957639', 'Send renewal proposal to Emily Davis', 'Prepare Q3 renewal offer with discount', 'completed', 'medium', '2026-07-05', 'Account Manager', 4), ('957639', 'Schedule demo for David Lee', 'Set up product demo for Innovate Co team', 'todo', 'medium', '2026-07-12', 'John Doe', 2), ('957639', 'Onboard DataFlow Analytics', 'Complete onboarding process for new customer', 'todo', 'high', '2026-07-15', 'Customer Success', 5)])
+2026-12-12 13:23:25,856 - aiosqlite - DEBUG - operation functools.partial(<built-in method executemany of sqlite3.Cursor object at 0x000002641F3DE240>, 'INSERT INTO tasks (user_id, title, description, status, priority, deadline, assigned_to, related_customer_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', [('957639', 'Follow up with John Smith on enterprise plan', 'Send pricing proposal and schedule follow-up call', 'todo', 'high', '2026-07-10', 'Sales Team', 1), ('957639', 'Prepare HIPAA compliance docs for Sunrise Healthcare', 'Compile all HIPAA-related documentation for Mike Chen', 'todo', 'high', '2026-07-08', 'Legal Team', 3), ('957639', 'Send renewal proposal to Emily Davis', 'Prepare Q3 renewal offer with discount', 'completed', 'medium', '2026-07-05', 'Account Manager', 4), ('957639', 'Schedule demo for David Lee', 'Set up product demo for Innovate Co team', 'todo', 'medium', '2026-07-12', 'John Doe', 2), ('957639', 'Onboard DataFlow Analytics', 'Complete onboarding process for new customer', 'todo', 'high', '2026-07-15', 'Customer Success', 5)]) completed
+2026-12-12 13:23:25,859 - aiosqlite - DEBUG - executing functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>)
+2026-12-12 13:23:25,860 - aiosqlite - DEBUG - operation functools.partial(<built-in method close of sqlite3.Cursor object at 0x000002641F3DE240>) completed
+2026-12-12 13:23:25,860 - services.mock_data - INFO - Inserted 5 mock records into tasks
+2026-12-12 13:23:25,860 - aiosqlite - DEBUG - executing functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,868 - aiosqlite - DEBUG - operation functools.partial(<built-in method commit of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,870 - aiosqlite - DEBUG - executing functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7100>)
+2026-12-12 13:23:25,870 - aiosqlite - DEBUG - operation functools.partial(<built-in method rollback of sqlite3.Connection object at 0x000002641F4B7100>) completed
+2026-12-12 13:23:25,870 - services.database - DEBUG - [DB_OP] Starting database initialization
+2026-12-12 13:23:25,870 - services.database - INFO - 🔧 Starting database initialization...
+2026-12-12 13:23:25,874 - core.database - INFO - Starting database initialization...
+2026-12-12 13:23:25,874 - core.database - INFO - Database already initialized
+2026-12-12 13:23:25,875 - services.database - INFO - 🔧 Database connection initialized, now creating tables if tables not exist...
+2026-12-12 13:23:25,875 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-12-12 13:23:25,876 - core.database - INFO - Tables already initialized
+2026-12-12 13:23:25,876 - services.database - INFO - 🔧 Table creation completed
+2026-12-12 13:23:25,876 - services.database - INFO - Database initialized successfully
+2026-12-12 13:23:25,876 - services.database - DEBUG - [DB_OP] Database initialization completed in 0.0060s
+2026-12-12 13:23:25,876 - services.auth - WARNING - Admin user ID or email not configured, skipping admin initialization
+2026-12-12 13:23:25,877 - main - INFO - === Application startup completed successfully ===
+2026-12-12 13:26:44,260 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-12-12 13:26:44,260 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0000s
+2026-12-12 13:26:44,260 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/users/profile
+2026-12-12 13:26:44,260 - core.database - ERROR - Database session error: 401: Authentication credentials were not provided
+Traceback (most recent call last):
+  File "C:\Users\alsha\OneDrive\Desktop\skills union\OPTIONAL ASSIGNMENT\CRM System Document\app\backend\core\database.py", line 553, in get_db
+    yield session
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\concurrency.py", line 66, in _asynccontextmanager_with_shielded_exit
+    yield value
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 764, in solve_dependencies
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 799, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\OneDrive\Desktop\skills union\OPTIONAL ASSIGNMENT\CRM System Document\app\backend\dependencies\auth.py", line 24, in get_bearer_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Authentication credentials were not provided")
+fastapi.exceptions.HTTPException: 401: Authentication credentials were not provided
+2026-12-12 13:26:44,283 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.0206s
+2026-12-12 13:26:44,286 - core.database - ERROR - Failed to create database session: 401: Authentication credentials were not provided
+Traceback (most recent call last):
+  File "C:\Users\alsha\OneDrive\Desktop\skills union\OPTIONAL ASSIGNMENT\CRM System Document\app\backend\core\database.py", line 553, in get_db
+    yield session
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\concurrency.py", line 66, in _asynccontextmanager_with_shielded_exit
+    yield value
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 165, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\routing.py", line 535, in app
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 764, in solve_dependencies
+    solved_result = await solve_dependencies(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\AppData\Local\Programs\Python\Python311\Lib\site-packages\fastapi\dependencies\utils.py", line 799, in solve_dependencies
+    solved = await call(**solved_result.values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alsha\OneDrive\Desktop\skills union\OPTIONAL ASSIGNMENT\CRM System Document\app\backend\dependencies\auth.py", line 24, in get_bearer_token
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Authentication credentials were not provided")
+fastapi.exceptions.HTTPException: 401: Authentication credentials were not provided
