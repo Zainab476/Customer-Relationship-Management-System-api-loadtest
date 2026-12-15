@@ -29,31 +29,37 @@ jobs:
       - name: Start FastAPI backend in background
         working-directory: app/backend
         env:
-          DATABASE_URL: sqlite+aiosqlite:///./crm_test.db
-          JWT_SECRET_KEY: ci-test-secret-key
-          JWT_ALGORITHM: HS256
-          JWT_EXPIRE_MINUTES: "60"
+          PYTHONUNBUFFERED: "1"
         run: |
           nohup uvicorn main:app --host 127.0.0.1 --port 8000 > /tmp/uvicorn.log 2>&1 &
           for i in $(seq 1 30); do
-            if curl -sf http://127.0.0.1:8000/docs > /dev/null; then
-              echo "Backend is ready"
-              break
+            if curl -sf http://127.0.0.1:8000/docs > /dev/null || curl -sf http://127.0.0.1:8000/openapi.json > /dev/null; then
+              echo "FastAPI backend is up."
+              exit 0
             fi
             sleep 1
           done
+          echo "FastAPI failed to start within 30 seconds."
+          cat /tmp/uvicorn.log
+          exit 1
 
       - name: Install k6
         run: |
-          sudo gpg -k
-          sudo gpg --no-default-keyring --keyring /usr/share/keyrings/k6-archive-keyring.gpg --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys C5AD17C747E3415A3642D57D77C6C491D6AC1D69
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends gpg ca-certificates curl
+          curl -fsSL https://dl.k6.io/key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/k6-archive-keyring.gpg
           echo "deb [signed-by=/usr/share/keyrings/k6-archive-keyring.gpg] https://dl.k6.io/deb stable main" | sudo tee /etc/apt/sources.list.d/k6.list
           sudo apt-get update
           sudo apt-get install -y k6
 
       - name: Run k6 baseline load test
-        run: k6 run loadtest/customers-baseline.js
+        env:
+          BASE_URL: http://127.0.0.1:8000
+        run: |
+          k6 run loadtest/customers-baseline.js
 
       - name: Show backend logs on failure
         if: failure()
-        run: cat /tmp/uvicorn.log || true
+        run: |
+          echo "=== Uvicorn Log ==="
+          cat /tmp/uvicorn.log || true
